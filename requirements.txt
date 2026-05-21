@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic-settings
+pydantic
+google-generativeai
+langchain-community
+langchain-google-genai
+langchain-text-splitters
+faiss-cpu
+python-dotenv
+streamlit
+requests
+email-validator

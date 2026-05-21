@@ -1,0 +1,19 @@
+# Python bytecode (the __pycache__ folders)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables (CRITICAL: Do not upload your keys!)
+.env
+
+# Virtual environment
+venv/
+ENV/
+
+# Logs and local data
+logs/
+data/faiss_index
+
+# Streamlit/OS files
+.streamlit/
+.DS_Store

@@ -1,0 +1,8 @@
+This is a sample company document used by the AI Email Automation Agent.
+
+Use this text as a quick knowledge base entry for email generation. It can include information about the company's services, values, or product offerings.
+
+Company Name: Proint
+Mission: Help clients automate emails with AI-enhanced, context-aware communication.
+
+Please replace this file with your real company documents in the /data folder.
