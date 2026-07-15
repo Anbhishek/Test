@@ -1,9 +1,13 @@
-# 📧 AI Email Automation Agent with Context-Aware RAG
+# AI Email Automation Agent with Context-Aware RAG
 
-A sophisticated backend and frontend system designed to automate professional email generation. This agent uses * Retrieval-Augmented Generation (RAG)* to scan company documents (PDFs/TXTs) and inject relevant context into **Google Gemini AI**, ensuring every email is accurate, branded, and purposeful.
+A sophisticated backend and frontend system designed to automate professional email generation. This agent uses **Retrieval-Augmented Generation (RAG)** to scan company documents (PDFs/TXTs) and inject relevant context into **Google Gemini AI**, ensuring every email is accurate, branded, and purposeful.
 
 ---
-
+• Built a full-stack system that automates professional email generation using a context-aware Retrieval
+Augmented Generation (RAG) pipeline 
+• Designed backend with FastAPI and an interactive frontend using Streamlit for end-to-end email automation 
+• Implemented semantic search using HuggingFace embeddings and FAISS vector store for context retrieval 
+• Integrated secure email delivery via SMTP over SSL (Gmail)
 
 ---
 
@@ -27,7 +31,7 @@ A sophisticated backend and frontend system designed to automate professional em
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |---|---|
