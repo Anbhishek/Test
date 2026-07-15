@@ -43,4 +43,14 @@ Augmented Generation (RAG) pipeline
 | Orchestration | LangChain |
 | Email Delivery | SMTP over SSL (Gmail) |
 
+<img width="955" height="499" alt="Screenshot 2026-05-20 122655" src="https://github.com/user-attachments/assets/5b1f3669-14b8-4400-ae9e-3bae7000cdce" />
+---
+---
+<img width="950" height="509" alt="Screenshot 2026-05-20 122716" src="https://github.com/user-attachments/assets/cb57f707-48b8-4b8c-885f-8f9bebaea7ca" />
+---
+---
+<img width="953" height="485" alt="Screenshot 2026-05-20 122828" src="https://github.com/user-attachments/assets/2a9c298c-9cb1-4665-a4bb-419dc9f74deb" />
+---
+
+
 
